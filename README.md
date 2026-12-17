@@ -2,6 +2,8 @@
 
 [![Listed on MCPMails Open Directory](https://mcpmails.com/directory/badge/radarbg-agent-tools.svg)](https://mcpmails.com/directory/radarbg-agent-tools)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-radarbg-radar-mcp-server-b40c3e23/badge.svg)](https://www.tensorblock.co/mcp/servers/github-radarbg-radar-mcp-server-b40c3e23)
+
 ## Quick start with `radar-x402` (PyPI) — 1,160+ pay-per-call x402 USDC APIs
 
 ```bash
